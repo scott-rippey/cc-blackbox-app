@@ -612,6 +612,10 @@ panel below (defaults: global).
   interactive session on this Mac and can steer it: send the next prompt,
   answer a permission ask, interrupt the turn, or stop the session. Shell
   tabs where you typed `claude` count too.
+- The phone's session list runs newest activity first: a prompt sent,
+  Claude finishing, or Claude asking moves a session to the top, and each
+  card shows how long ago that was. Needs phone
+  1.5.2 or newer; older phones keep ordering by when a session started.
 - Everything travels through a relay (relay.ccblackbox.app) that only
   routes ciphertext: pairing is a QR code shown on the Mac, every message is
   end-to-end encrypted between the Mac and the phone, and the relay holds

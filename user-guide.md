@@ -846,6 +846,10 @@ ask, interrupt, or stop a session from wherever you are.
 2. The phone shows this Mac's name; the Mac lists the phone with a live dot
    while it is connected and a last-seen time otherwise. Two phones can be
    paired; unpair from either side.
+   The phone lists sessions newest activity first: the one that last
+   changed hands is on top (you sent something, Claude finished, or
+   Claude asked), and each card shows how long ago that was. This needs the phone app at
+   1.5.2 or newer.
 3. On the phone, open a session to watch it. Its name on the phone follows
    the name here, and the whole conversation loads when you open it. When Claude asks for
    permission, the ask appears on the phone with **Allow** and **Deny**; the

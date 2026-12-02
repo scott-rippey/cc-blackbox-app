@@ -17,6 +17,14 @@ All CC-Blackbox releases, newest first. Each entry mirrors that version's
 - ...
 -->
 
+## v4.23.0 — 2026-12-02
+
+The phone part of this release needs version 1.5.2 of the CC Blackbox app for iPhone and iPad, which is on its way to the App Store. Until you have it, the phone app works exactly as before.
+
+### Improved
+- **The phone's session list runs newest activity first.** The list used to be ordered by when each session was started, so a session opened days ago and used a minute ago sat below one opened this morning and left alone. Now the session that last changed hands is on top: you sent something, Claude finished, or Claude asked you a question. Each card shows how long ago that was, and a session holds its place while Claude works through a turn.
+- **Electron 45.6.0** (Chromium 156.0.8078.114), the newest stable Electron, with its browser engine and security fixes. macOS 13 or later is still the requirement.
+
 ## v4.22.1 — 2026-11-22
 
 This goes with version 1.5 of the CC Blackbox app for iPhone and iPad, which is on its way to the App Store.
