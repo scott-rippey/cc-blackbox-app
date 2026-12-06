@@ -780,7 +780,8 @@ panel below (defaults: global).
   and
   **Glass background**: the window becomes genuinely transparent so the
   desktop shows through the app, sharp, at a subtle strength that never
-  fights readability. Toggling it recreates the window in place: dirty
+  fights readability. Toggling it recreates the window in place, and every terminal comes
+  back as it was, scrollback included: dirty
   editor tabs are saved first (the toggle refuses if a save fails or a file
   has an unresolved disk conflict), and terminals reattach.
 - **Database**: the recorder keeps what it shows. Each event row holds the

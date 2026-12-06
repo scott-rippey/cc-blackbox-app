@@ -992,8 +992,9 @@ reconnects on its own.
   **Glass background**: the window turns genuinely transparent so your
   desktop shows through the app (subtle, still fully readable). The window
   blinks once as it recreates when you toggle; unsaved editor tabs are
-  saved first (the toggle refuses if a save fails), and terminals reattach
-  automatically.
+  saved first (the toggle refuses if a save fails), and every terminal
+  comes back as it was, scrollback included. The same is true when you
+  close the window and reopen it from the Dock.
 - **Model Prices**: the $/MTok table behind all cost math: input, output,
   cache read, and cache-write at 5-minute and 1-hour TTLs, plus **Long**
   for a model priced by prompt length (Haiku 5.5 shows >100k ×5: a request

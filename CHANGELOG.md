@@ -17,6 +17,14 @@ All CC-Blackbox releases, newest first. Each entry mirrors that version's
 - ...
 -->
 
+## v4.23.1 — 2026-12-06
+
+### Fixed
+- **Terminals come back after the window is recreated.** Turning the glass background on or off in the middle of working left every terminal blank until you clicked it, and Claude Code's status line at the bottom never came back. The same happened after closing the window and reopening it from the Dock. Every terminal now returns exactly as it was, status line and scrollback included, with nothing to click. Plain shell tabs keep their earlier output too, which they used to lose.
+
+### Improved
+- **Electron 45.6.1** (Chromium 156.0.8078.129), the newest stable Electron, with its browser engine and security fixes. macOS 13 or later is still the requirement.
+
 ## v4.23.0 — 2026-12-02
 
 The phone part of this release needs version 1.5.2 of the CC Blackbox app for iPhone and iPad, which is on its way to the App Store. Until you have it, the phone app works exactly as before.
