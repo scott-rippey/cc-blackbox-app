@@ -351,6 +351,16 @@ Claude Code handles the mouse itself: click in the prompt to place the
 cursor, drag to select (it copies on release). To make a native terminal
 selection instead, hold Shift or Option while you drag.
 
+Click a web link in a terminal and CC Blackbox asks before opening it,
+every time. The dialog shows the full address and the site it really goes
+to (a link's text can say one thing and point somewhere else). Choose
+**Open in default browser**, **Open in CC Blackbox** (the link loads in the
+Browser pane and replaces the page that is there), or **Cancel**. Only web
+links open; a link to a file or another app does nothing. One of the two
+Open buttons is highlighted, and Enter picks it: choose which in
+**Settings → Appearance and behavior → Terminal links highlight**. The
+dialog still appears every time.
+
 The Terminals list (a pane of its own, on the right by default; the terminal
 viewport is a separate pane so the two can sit apart) has two spawn buttons:
 
@@ -981,7 +991,8 @@ reconnects on its own.
     Nothing installs by itself.
 - **Appearance and behavior**: app-wide font size (10–18 px; the slider previews on the
   card, Apply resizes the whole app; the title bar stays its normal size),
-  the autosave switch, a **Show walkthrough** switch that runs the guided
+  the autosave switch, **Terminal links highlight** (which answer the
+  terminal's link dialog highlights: Default browser or CC Blackbox), a **Show walkthrough** switch that runs the guided
   tour while it is on, a **Reset Cockpit layout** button (every pane back to
   its default place; also under View), and
   **Show notifications** and **Play notification sound**: the app posts
@@ -1126,7 +1137,8 @@ reconnects on its own.
   folder's shell (or in one new shell for the folder if yours is busy);
   a session from the ▶ Claude button comes back as a Claude tab.
 - Links in rendered markdown, DOCX, and agent reports open in your system
-  browser, never inside the app. A rendered HTML page's links and popups go
+  browser, never inside the app. A link in a terminal asks first and lets
+  you pick your system browser or the Browser pane. A rendered HTML page's links and popups go
   nowhere, and its scripts run only when you turn on Run scripts.
 - Folders become workspace roots or projects only through the native folder
   dialog; the app refuses paths that weren't explicitly picked.

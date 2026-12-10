@@ -17,6 +17,18 @@ All CC-Blackbox releases, newest first. Each entry mirrors that version's
 - ...
 -->
 
+## v4.24.0 — 2026-12-10
+
+### Fixed
+- **Links in a terminal open again.** Clicking a link in a terminal asked whether to open it and then did nothing. Now it opens.
+
+### New
+- **Choose where a terminal link opens.** Every click on a web link shows one dialog with the full address and the site it really goes to (a link's text can say one thing and point somewhere else). You choose **Open in default browser**, **Open in CC Blackbox** (the link loads in the Browser pane), or **Cancel**. It asks every time, for plain addresses and for links whose text hides the address. Only web links open; a link to a file or another app does nothing.
+- **Terminal links highlight** in Settings → Appearance and behavior: pick which of the two Open buttons is highlighted, the one Enter chooses.
+
+### Improved
+- **Electron 45.7.0** (Chromium 156.0.8078.129), the newest stable Electron, with its fixes. macOS 13 or later is still the requirement.
+
 ## v4.23.1 — 2026-12-06
 
 ### Fixed

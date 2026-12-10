@@ -773,7 +773,8 @@ panel below (defaults: global).
   length, such as Haiku 5.5's 5x over 100k tokens) behind all cost math;
   add or remove models freely.
 - **Appearance and behavior**: the app-wide font-size slider (previews on the card;
-  Apply resizes the whole app), the autosave toggle, **Show notifications**
+  Apply resizes the whole app), the autosave toggle, **Terminal links
+  highlight** (which answer the link dialog highlights), **Show notifications**
   and **Play notification sound** (turn every desktop notification off, or
   keep them but silent), a **Reset Cockpit
   layout** button (every pane back to its default place; also under View),
@@ -886,6 +887,14 @@ panel below (defaults: global).
   it. A permission ask always notifies, even from one of those.
 - Links in any rendered content (markdown, DOCX, agent reports) open in the
   system browser; the window itself never navigates.
+- **A link clicked in a terminal asks first, every time.** The dialog shows
+  the full address and the site it really goes to, with three answers: Open
+  in default browser, Open in CC Blackbox (the Browser pane, replacing the
+  page that is there), or Cancel. **Settings → Appearance and behavior →
+  Terminal links highlight** picks which of the two is highlighted, the one
+  Enter chooses; the dialog still appears every time. Both kinds of terminal link get it: a
+  plain web address and a hyperlink whose text hides its address. Only web
+  links (http and https) open; anything else does nothing.
 - All data lives locally in `~/Library/Application Support/CC-Blackbox/ccb.db`.
   Nothing leaves the machine, and the database snapshots itself to a
   timestamped backup before any schema upgrade (newest 2 kept; each is a
