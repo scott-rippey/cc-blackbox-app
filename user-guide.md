@@ -356,10 +356,8 @@ every time. The dialog shows the full address and the site it really goes
 to (a link's text can say one thing and point somewhere else). Choose
 **Open in default browser**, **Open in CC Blackbox** (the link loads in the
 Browser pane and replaces the page that is there), or **Cancel**. Only web
-links open; a link to a file or another app does nothing. One of the two
-Open buttons is highlighted, and Enter picks it: choose which in
-**Settings → Appearance and behavior → Terminal links highlight**. The
-dialog still appears every time.
+links open; a link to a file or another app does nothing. No answer is
+preselected: click the one you want.
 
 The Terminals list (a pane of its own, on the right by default; the terminal
 viewport is a separate pane so the two can sit apart) has two spawn buttons:
@@ -991,8 +989,7 @@ reconnects on its own.
     Nothing installs by itself.
 - **Appearance and behavior**: app-wide font size (10–18 px; the slider previews on the
   card, Apply resizes the whole app; the title bar stays its normal size),
-  the autosave switch, **Terminal links highlight** (which answer the
-  terminal's link dialog highlights: Default browser or CC Blackbox), a **Show walkthrough** switch that runs the guided
+  the autosave switch, a **Show walkthrough** switch that runs the guided
   tour while it is on, a **Reset Cockpit layout** button (every pane back to
   its default place; also under View), and
   **Show notifications** and **Play notification sound**: the app posts

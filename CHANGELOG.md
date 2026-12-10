@@ -17,6 +17,11 @@ All CC-Blackbox releases, newest first. Each entry mirrors that version's
 - ...
 -->
 
+## v4.24.1 — 2026-12-10
+
+### Fixed
+- **The link dialog no longer preselects an answer.** 4.24.0 highlighted one of the two Open buttons in the terminal's link dialog and added a setting for which one. The highlight disappeared as soon as the setting was changed, and it added nothing: you click the answer you want either way. Both are gone. The dialog shows its three buttons with none preselected, and the **Terminal links highlight** setting is removed.
+
 ## v4.24.0 — 2026-12-10
 
 ### Fixed
